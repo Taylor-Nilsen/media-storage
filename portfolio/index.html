@@ -1,5 +1,11 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><meta charset="utf-8">
+<script>
+// The print portfolio's video links (#video-<name>) used to play here. They now open the same video on the portfolio site.
+{ const to = { 'wash-run': 'magnetic-resin-wash/figure-81', 'rocket-launch': 'high-powered-model-rocket/figure-110', 'onewheel-sparks': 'custom-bumper-with-sparker-inlay/figure-157',
+    'itd-practice': 'ftc-robot-2024-25/figure-164', 'itd-comp': 'ftc-robot-2024-25/figure-165', 'cs-drone-launcher': 'ftc-robot-2023-24/figure-185' }[location.hash.slice(7)];
+  if (location.hash.startsWith('#video-') && to) location.replace('https://taylornilsen.com/#' + to); }
+</script><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Taylor Nilsen Engineering Portfolio</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&display=swap">
 <style>
